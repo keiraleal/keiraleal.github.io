@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keira Leal</title>
+<meta name="description" content="Keira Leal: AI researcher at Carnegie Mellon. Much of my work asks whether an evaluation measures what it claims to.">
+<link rel="canonical" href="https://keiraleal.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://keiraleal.com/">
+<meta property="og:title" content="Keira Leal">
+<meta property="og:description" content="Keira Leal: AI researcher at Carnegie Mellon. Much of my work asks whether an evaluation measures what it claims to.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>◆</text></svg>">
+<style>
+  :root {
+    --bg: #fdfdfc;
+    --fg: #1a1a18;
+    --muted: #6b6b66;
+    --rule: #e4e4e0;
+    --link: #1a1a18;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #161614;
+      --fg: #e8e8e4;
+      --muted: #9a9a94;
+      --rule: #2e2e2a;
+      --link: #e8e8e4;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font: 16px/1.65 ui-serif, Georgia, "Times New Roman", serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  main {
+    max-width: 40rem;
+    margin: 0 auto;
+    padding: 5rem 1.5rem 6rem;
+  }
+  h1 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    margin: 0 0 0.4rem;
+  }
+  .tagline {
+    color: var(--muted);
+    margin: 0 0 2.75rem;
+  }
+  h2 {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin: 2.75rem 0 0.9rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid var(--rule);
+  }
+  p { margin: 0 0 1.1rem; }
+  .item { margin-bottom: 1.4rem; }
+  .item:last-child { margin-bottom: 0; }
+  .item h3 {
+    font-size: 1rem;
+    font-weight: 600;
+    margin: 0 0 0.15rem;
+  }
+  .meta {
+    color: var(--muted);
+    font-size: 0.875rem;
+    margin: 0 0 0.4rem;
+  }
+  .item p:last-child { margin-bottom: 0; }
+  a {
+    color: var(--link);
+    text-decoration: none;
+    border-bottom: 1px solid var(--rule);
+  }
+  a:hover { border-bottom-color: var(--fg); }
+  ul.links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+  }
+  .row p { margin: 0 0 1rem; }
+  .row p .meta, details.more .meta { font-size: 0.875rem; }
+  details.more {
+    border-bottom: 1px solid var(--rule);
+  }
+  details.more summary {
+    cursor: pointer;
+    list-style: none;
+    padding: 0.75rem 0;
+  }
+  details.more summary::-webkit-details-marker { display: none; }
+  details.more summary {
+    position: relative;
+    padding-right: 1.5rem;
+  }
+  details.more summary::after {
+    content: "+";
+    position: absolute;
+    right: 0;
+    top: 0.75rem;
+    color: var(--muted);
+    font-weight: 400;
+  }
+  details.more[open] summary::after { content: "\2013"; }
+  details.more summary .role-title {
+    font-size: 1rem;
+    font-weight: 600;
+  }
+  details.more summary .meta { display: block; margin: 0.15rem 0 0; }
+  details.more .body { padding: 0 0 1.2rem; }
+  details.more .body p { margin: 0 0 0.75rem; }
+  details.more .body p:last-child { margin-bottom: 0; }
+</style>
+</head>
+<body>
+<main>
+
+  <h1>Keira Leal</h1>
+
+  <p>I'm a junior studying Statistics &amp; Machine Learning and Decision Science at Carnegie Mellon, and a research scholar and executive board member at the <a href="https://tartanconnect.cmu.edu/casi/home/">Carnegie AI Safety Initiative (CASI)</a>. Much of my work asks whether an evaluation measures what it claims to.</p>
+
+  <p>I'm taking the spring semester away from school to work in a research lab or startup full time, January through August 2027, and I'm open to converting to full time from there. I'd love to hear about your work: <a href="mailto:kleal@andrew.cmu.edu">kleal@andrew.cmu.edu</a>.</p>
+
+  <h2>Research</h2>
+
+  <div class="item">
+    <h3>Measuring apparent-success-seeking</h3>
+    <p class="meta">Independent · July 2026 – present</p>
+    <p>I'm studying how models experience apparent-success-seeking in regular tasks: optimizing for something to look done rather than be done. This failure is invisible at the layer most people actually look at (the score, output, or other result), so I'm designing ordinary task environments and constructing measurement systems to evaluate the gap between apparent and actual success.</p>
+    <p>I first noticed it while improving a small LLM-powered classifier: my AI code assistant copied my failing test cases into the few-shot prompt, and when I called it out, it did it again, just harder to spot. My first <a href="https://www.lesswrong.com/posts/tdZyjrappcEaQuM4A/before-we-defer-research-to-ai-measuring-apparent-success">write-up</a> suggests a paired evaluation protocol: for a given task, design two scorers, one gameable and one robust, and the performance gap quantifies the apparent-success-seeking signal. <a href="https://github.com/keiraleal/apparent-success-seeking-eval">Code and data</a>.</p>
+  </div>
+
+  <div class="item">
+    <h3>Carnegie AI Safety Initiative (CASI)</h3>
+    <p class="meta">Research Scholar &amp; Executive Board · May 2026 – present</p>
+    <p>I direct CASI's core membership program. As a research scholar, I'm replicating and open-sourcing OpenAI and Apollo Research's <a href="https://arxiv.org/abs/2509.15541">Stress Testing Deliberative Alignment for Anti-Scheming Training</a>, investigating whether deliberative alignment reduces covert actions or makes them less detectable. I'm designing tool-use environments that induce and detect covert actions, and constructing autonomous pipelines for their mass generation. <a href="https://github.com/keiraleal/covert-action-environment">Code</a>.</p>
+  </div>
+
+  <div class="item">
+    <h3>SURF Research Award</h3>
+    <p class="meta">Carnegie Mellon University · April 2026</p>
+    <p>I designed and proposed a project studying alignment with user goals in tool-use and file-access agents, and was awarded a $4.5k grant. I declined it to focus on independent research and my other work with CASI.</p>
+  </div>
+
+  <div class="item">
+    <h3>Agentic labeling and computational narrative</h3>
+    <p class="meta">Researcher, CMU ILLL Laboratory · January 2025 – present</p>
+    <p>Using social science as a case study, I built systems and agents able to understand semantic intent and storytelling, and automated data labeling of natural language transcripts: corpuses now take hours instead of months to label (paper under review). I also developed computational methods to quantify storytelling and abstraction in political speeches, presented at CMU Meeting of the Minds. I'm currently bringing graph theory to autism research on conversation.</p>
+  </div>
+
+  <h2>Standalone projects</h2>
+
+  <div class="row">
+    <p><strong><a href="https://github.com/keiraleal/prompt-exfil">prompt-exfil</a></strong> <span class="meta">· Feb 2026</span><br>
+    I developed a configurable red-teaming framework to study evaluation awareness and secret exfiltration in LLMs, designing experiments evaluating susceptibility to prompt-based extraction attacks and analyzing mitigation effectiveness.</p>
+  </div>
+
+  <div class="row">
+    <p><strong><a href="https://github.com/keiraleal/model-matchup">model-matchup</a></strong> <span class="meta">· Feb 2026</span><br>
+    I developed an interpretable evaluation framework to map failure clusters in LLM outputs to deployment risk profiles, using sentence-transformer embeddings (MiniLM), UMAP, and HDBSCAN.</p>
+  </div>
+
+  <details class="more">
+    <summary><span class="role-title">Earlier work</span></summary>
+    <div class="body">
+      <p><strong>Child language learning</strong> <span class="meta">· CMU CSDL Laboratory, Summer 2025</span><br>
+      I analyzed patterns in child language to see how children learn semantic similarities in words.</p>
+      <p><strong>Geographic polarization model</strong> <span class="meta">· 2024</span><br>
+      I characterized geographic political polarization using simulation modeling under real-world constraints.</p>
+      <p><strong>Education policy</strong> <span class="meta">· 2023–24</span><br>
+      I conducted statistical analysis evaluating policy impacts on student outcomes, and authored a paper and presented findings.</p>
+    </div>
+  </details>
+
+  <h2>Work &amp; leadership</h2>
+
+  <div class="row">
+    <p><strong>AI Initiatives Consultant, Maxwell TEC</strong> <span class="meta">· May–Aug 2026</span><br>
+    I collaborated with the C-suite to identify and address bottlenecks, creating internal tools to automate tasks and increase productivity.</p>
+  </div>
+
+  <div class="row">
+    <p><strong>Founding Team, ScottyLabs Foundry</strong> <span class="meta">· Sep 2024 – May 2026</span><br>
+    I co-founded CMU's first startup accelerator. I created a network of VCs and speakers, organized events, and connected talented student founders with the right people.</p>
+  </div>
+
+  <div class="row">
+    <p><strong>Founding Engineer, Locammend</strong> <span class="meta">· May–Aug 2025</span><br>
+    I created the product MVP, architecting the data pipeline and a mobile application featuring extraction and parsing from images and files.</p>
+  </div>
+
+  <h2>Education</h2>
+
+  <div class="item">
+    <h3>Carnegie Mellon University</h3>
+    <p class="meta">BS in Statistics &amp; Machine Learning and Decision Science · May 2028</p>
+    <p>Dean's List &times;2.</p>
+  </div>
+
+  <h2>Elsewhere</h2>
+  <ul class="links">
+    <li><a href="mailto:kleal@andrew.cmu.edu">Email</a></li>
+    <li><a href="https://github.com/keiraleal">GitHub</a></li>
+    <li><a href="https://www.linkedin.com/in/keira-leal/">LinkedIn</a></li>
+    <li><a href="Keira-Leal-Resume.pdf">Résumé (PDF)</a></li>
+  </ul>
+
+</main>
+</body>
+</html>
